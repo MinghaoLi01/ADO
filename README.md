@@ -1,5 +1,4 @@
-# ADO
-
+# [AAAI'2027] Optimizing What Counts: Augmented and Decoupled Optimization for Quantity Alignment in Text-to-Image Generation
 ## Installation
 
 ```bash
